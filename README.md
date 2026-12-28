@@ -10,7 +10,7 @@ Physician from Uttarakhand, India. Worked inside the health system, in emergency
 
 **Investigations**
 
-<a href="https://github.com/hrishitaramola/Mapbiotic-"><img src="assets/mapbiotic.svg" width="100%" alt="Mapbiotic, a tile map of India with one square per state or union territory. Which antibiotic is still likely to work here? Open the project."></a>
+<a href="https://github.com/hrishitaramola/Mapbiotic-"><img src="assets/mapbiotic-map.svg" width="100%" alt="Mapbiotic, a tile map of India with one square per state or union territory. Which antibiotic is still likely to work here? Open the project."></a>
 
 A state-by-state map of antibiotic susceptibility across India, so doctors can choose empirical therapy with local resistance in mind. Decision support only: the patient's culture result and treatment guidelines come first.
 
