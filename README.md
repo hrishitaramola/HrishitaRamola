@@ -27,4 +27,4 @@ AI for Indian healthcare should be tested on Indian patients, in Indian clinics.
 
 <a href="https://substack.com/@thehumanvariable3"><img src="assets/substack.svg" width="100%" alt="Read The Human Variable, by Dr. Rishita Ramola, on Substack"></a>
 
-<img src="assets/reading.svg" width="100%" alt="Prescribed reading: Why Zebras Don't Get Ulcers by Robert M. Sapolsky. One chapter at night. Repeat as needed.">
+<img src="assets/reading-card.svg" width="100%" alt="Prescribed reading: Why Zebras Don't Get Ulcers by Robert M. Sapolsky. One chapter at night. Repeat as needed. Lifetime doses: 1,000 books.">
