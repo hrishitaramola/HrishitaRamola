@@ -1,42 +1,34 @@
-<img src="assets/banner.svg" width="100%" alt="Dr. Rishita Ramola. Between the art of medicine and the intelligence of machines.">
+<p><img src="assets/h-roof.svg" width="100%" align="top" alt="A hospital building in the mountains. The sign reads: Dr. Rishita Ramola. Between the art of medicine and the intelligence of machines."><img src="assets/h-opd.svg" width="100%" align="top" alt="Floor 5, OPD. Presenting complaint: good health technology that never reaches the last village. The history is in the plain text below."><a href="https://github.com/hrishitaramola/Mapbiotic-"><img src="assets/h-lab.svg" width="100%" align="top" alt="Floor 4, Laboratory. Mapbiotic: which antibiotic is still likely to work here? Open the project."></a><img src="assets/h-ward.svg" width="100%" align="top" alt="Floor 3, Ward. Impression and plan, given in the plain text below."><a href="https://substack.com/@thehumanvariable3"><img src="assets/h-read.svg" width="100%" align="top" alt="Floor 2, Reading room. Read The Human Variable on Substack."></a><img src="assets/h-pharmacy.svg" width="100%" align="top" alt="Floor 1, Pharmacy. Reading now: Why Zebras Don&#39;t Get Ulcers by Robert M. Sapolsky."><a href="https://www.linkedin.com/in/rishitaramola"><img src="assets/h-reception.svg" width="100%" align="top" alt="Ground floor, open for consults. Clinical AI advisor and consultant. Request a consult on LinkedIn."></a><img src="assets/h-street.svg" width="100%" align="top" alt="An ambulance on the road outside"></p>
 
-## Case sheet
+<details>
+<summary>Read this page as plain text</summary>
 
-**Presenting complaint**<br>
-Good health technology that never reaches the last village.
+**Dr. Rishita Ramola.** Between the art of medicine and the intelligence of machines.
 
-**History**<br>
-Physician from Uttarakhand, India. Worked inside the health system, in emergency and general medicine, and saw its gaps up close. Now working to close them with AI and machine learning.
+**Presenting complaint:** Good health technology that never reaches the last village.
 
-**Investigations**
+**History:** Physician from Uttarakhand, India. Worked inside the health system, in emergency and general medicine, and saw its gaps up close. Now working to close them with AI and machine learning.
 
-<a href="https://github.com/hrishitaramola/Mapbiotic-"><img src="assets/mapbiotic-map.svg" width="100%" alt="Mapbiotic, a tile map of India with one square per state or union territory. Which antibiotic is still likely to work here? Open the project."></a>
+**Investigations:** [Mapbiotic](https://github.com/hrishitaramola/Mapbiotic-), a state-by-state map of antibiotic susceptibility across India, so doctors can choose empirical therapy with local resistance in mind. Decision support only: the patient's culture result and treatment guidelines come first.
 
-A state-by-state map of antibiotic susceptibility across India, so doctors can choose empirical therapy with local resistance in mind. Decision support only: the patient's culture result and treatment guidelines come first.
+**Impression:** AI for Indian healthcare should be tested on Indian patients, in Indian clinics.
 
-**Impression**<br>
-AI for Indian healthcare should be tested on Indian patients, in Indian clinics.
-
-**Plan**
+**Plan:**
 
 1. Learn the machines properly.
 2. Stay close to the patients.
 3. Build for the clinic at the end of the road.
 
-**Follow-up**
+**Follow-up:** I write [The Human Variable](https://substack.com/@thehumanvariable3) on Substack.
 
-<a href="https://substack.com/@thehumanvariable3"><img src="assets/substack.svg" width="100%" alt="Read The Human Variable, by Dr. Rishita Ramola, on Substack"></a>
+**Reading now:** *Why Zebras Don't Get Ulcers* by Robert M. Sapolsky.
 
-<img src="assets/reading-refills.svg" width="100%" alt="Reading now: Why Zebras Don't Get Ulcers by Robert M. Sapolsky. One chapter at night. Repeat as needed. Refills: always. There is a next book waiting.">
-
-## Open for consults
-
-Healthcare AI needs a doctor in the room before it meets a patient. I'm available to teams as a clinical AI advisor and consultant, for questions like:
+**Open for consults:** Healthcare AI needs a doctor in the room before it meets a patient. I'm available to teams as a clinical AI advisor and consultant, for questions like:
 
 - Is this answer safe to show a patient?
 - Would this work in a crowded Indian OPD?
 - What did the model miss that a doctor would catch?
 
-**[Request a consult →](https://www.linkedin.com/in/rishitaramola)**
+[Request a consult on LinkedIn](https://www.linkedin.com/in/rishitaramola). For AI and health teams. Not for personal medical advice.
 
-<sub>For AI and health teams. Not for personal medical advice.</sub>
+</details>
