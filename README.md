@@ -28,3 +28,15 @@ AI for Indian healthcare should be tested on Indian patients, in Indian clinics.
 <a href="https://substack.com/@thehumanvariable3"><img src="assets/substack.svg" width="100%" alt="Read The Human Variable, by Dr. Rishita Ramola, on Substack"></a>
 
 <img src="assets/reading-refills.svg" width="100%" alt="Reading now: Why Zebras Don't Get Ulcers by Robert M. Sapolsky. One chapter at night. Repeat as needed. Refills: always. There is a next book waiting.">
+
+## Open for consults
+
+Healthcare AI needs a doctor in the room before it meets a patient. I'm available to teams as a clinical AI advisor and consultant, for questions like:
+
+- Is this answer safe to show a patient?
+- Would this work in a crowded Indian OPD?
+- What did the model miss that a doctor would catch?
+
+**[Request a consult →](https://www.linkedin.com/in/rishitaramola)**
+
+<sub>For AI and health teams. Not for personal medical advice.</sub>
