@@ -1,1 +1,26 @@
-# HrishitaRamola-
+<img src="assets/banner.svg" width="100%" alt="Dr. Rishita Ramola. Between the art of medicine and the intelligence of machines.">
+
+## Case sheet
+
+**Presenting complaint**<br>
+Good health technology that never reaches the last village.
+
+**History**<br>
+Physician from Uttarakhand, India. Worked inside the health system, in emergency and general medicine, and saw its gaps up close. Now working to close them with AI and machine learning.
+
+**Investigations**
+
+<a href="https://github.com/hrishitaramola/Mapbiotic-"><img src="assets/mapbiotic.svg" width="100%" alt="Mapbiotic. Which antibiotic is still likely to work here? Open the project."></a>
+
+A state-by-state map of antibiotic susceptibility across India, so doctors can choose empirical therapy with local resistance in mind. Decision support only: the patient's culture result and treatment guidelines come first.
+
+**Impression**<br>
+AI for Indian healthcare should be tested on Indian patients, in Indian clinics.
+
+**Plan**
+
+1. Learn the machines properly.
+2. Stay close to the patients.
+3. Build for the clinic at the end of the road.
+
+<img src="assets/reading.svg" width="100%" alt="Prescribed reading: Why Zebras Don't Get Ulcers by Robert M. Sapolsky. One chapter at night. Repeat as needed.">
